@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Ile-Ife Chamber of Commerce</title>
+  <meta name="description" content="The Ile-Ife Chamber of Commerce connects local businesses. See upcoming events, current weather, featured members, and how to join.">
+  <meta name="author" content="Mike Asiabaka">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ile-Ife Chamber of Commerce">
+  <meta property="og:description" content="The Ile-Ife Chamber of Commerce connects local businesses. See upcoming events, current weather, featured members, and how to join.">
+  <meta property="og:image" content="https://mikedechelsea.github.io/wdd231/chamber/images/og-image.png">
+  <meta property="og:url" content="https://mikedechelsea.github.io/wdd231/chamber/index.html">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/date.js" defer></script>
+  <script src="scripts/theme.js" defer></script>
+  <script type="module" src="scripts/weather.js"></script>
+  <script type="module" src="scripts/spotlights.js"></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <img src="images/logo.svg" alt="Ile-Ife Chamber of Commerce logo" width="56" height="56">
+      <p class="site-name">Ile-Ife Chamber of Commerce</p>
+      <button id="theme-button" type="button" aria-pressed="false" aria-label="Dark mode">
+        <span class="theme-icon"></span>
+      </button>
+      <button id="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav id="primary-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" class="current" aria-current="page">Home</a></li>
+          <li><a href="directory.html">Directory</a></li>
+          <li><a href="join.html">Join</a></li>
+          <li><a href="discover.html">Discover</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="home">
+    <div class="hero">
+      <img src="images/hero.svg" alt="Illustration of Ile-Ife market stalls, buildings, and palm trees at sunrise" width="1200" height="500" fetchpriority="high">
+      <div class="hero-message">
+        <h1>Grow with Ile-Ife</h1>
+        <p>Connecting local businesses and our community.</p>
+        <a class="cta" href="join.html">Join the Chamber</a>
+      </div>
+    </div>
+
+    <div class="home-grid">
+      <section class="panel" aria-labelledby="events-heading">
+        <h2 id="events-heading">Current Events</h2>
+        <ul class="panel-body events">
+          <li><time datetime="2026-12-05">5 December 2026</time><span>Business Networking Breakfast</span></li>
+          <li><time datetime="2026-12-12">12 December 2026</time><span>Made-in-Ife Holiday Market</span></li>
+          <li><time datetime="2027-01-16">16 January 2027</time><span>Digital Skills Workshop for Small Businesses</span></li>
+        </ul>
+      </section>
+
+      <section class="panel" aria-labelledby="weather-heading">
+        <h2 id="weather-heading">Current Weather</h2>
+        <div id="current-weather" class="panel-body current-weather" aria-live="polite">
+          <p>Loading weather…</p>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="forecast-heading">
+        <h2 id="forecast-heading">3-Day Forecast</h2>
+        <div class="panel-body">
+          <p class="note">Daily high temperature</p>
+          <ul id="forecast" class="forecast" aria-live="polite">
+            <li>Loading forecast…</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <section aria-labelledby="spotlight-heading">
+      <h2 id="spotlight-heading" class="section-title">Member Spotlights</h2>
+      <div id="spotlights" class="spotlights" aria-live="polite">
+        <p>Loading spotlights…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <p class="footer-title">Ile-Ife Chamber of Commerce</p>
+        <address>
+          10 Sample Chamber Road<br>
+          Ile-Ife, Osun State, Nigeria<br>
+          <a href="mailto:info@example.com">info@example.com</a><br>
+          <a href="tel:+2348000000100">+234 800 000 0100</a>
+        </address>
+      </div>
+      <ul class="social">
+        <li><a href="https://www.youtube.com/" aria-label="YouTube"><img src="images/youtube.svg" alt="" width="48" height="48"></a></li>
+        <li><a href="https://twitter.com/" aria-label="Twitter"><img src="images/twitter.svg" alt="" width="48" height="48"></a></li>
+        <li><a href="https://www.linkedin.com/" aria-label="LinkedIn"><img src="images/linkedin.svg" alt="" width="48" height="48"></a></li>
+      </ul>
+      <div>
+        <p>WDD 231 Class Project</p>
+        <p>Mike Asiabaka</p>
+        <p>&copy; <span id="currentyear"></span> Ile-Ife Chamber of Commerce</p>
+        <p id="lastModified"></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

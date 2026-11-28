@@ -27,9 +27,31 @@
   }
 
   .footer-inner { grid-template-columns: repeat(3, 1fr); }
+
+  /* Home page: message moves onto the hero, content moves into columns */
+  .hero img { aspect-ratio: 12 / 5; }
+
+  .hero-message {
+    position: absolute;
+    top: 50%;
+    left: 2rem;
+    transform: translateY(-50%);
+    max-width: 22rem;
+    padding: 1.25rem 1.5rem;
+    border-radius: 8px;
+    background: rgba(10, 40, 26, 0.88);
+    text-align: left;
+  }
+
+  .home-grid { grid-template-columns: repeat(2, 1fr); }
+  .home-grid .panel:first-child { grid-column: 1 / -1; }
+  .spotlights { grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); }
 }
 
 @media (min-width: 1000px) {
+  .home-grid { grid-template-columns: 1.3fr 1fr 1fr; }
+  .home-grid .panel:first-child { grid-column: auto; }
+
   .list .member { grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); }
   .list .details { grid-template-columns: 1fr 1fr 1.3fr; }
 }

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f5c7a"/>
+      <stop offset="0.65" stop-color="#e9a15b"/>
+      <stop offset="1" stop-color="#ffd36b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="500" fill="url(#sky)"/>
+  <circle cx="780" cy="250" r="90" fill="#ffe7a8"/>
+  <path d="M0 330Q200 220 420 310T820 290T1200 270V500H0Z" fill="#3d7a53"/>
+  <path d="M0 380Q250 300 520 370T1200 340V500H0Z" fill="#14472f"/>
+  <!-- buildings -->
+  <g fill="#f4e3c8">
+    <rect x="470" y="300" width="130" height="100"/>
+    <rect x="620" y="260" width="110" height="140"/>
+    <rect x="880" y="295" width="150" height="105"/>
+  </g>
+  <g fill="#8f3b1b">
+    <path d="M455 305L535 250L615 305Z"/>
+    <path d="M608 265L675 215L742 265Z"/>
+    <path d="M865 300L955 245L1045 300Z"/>
+  </g>
+  <g fill="#5a3a28">
+    <path d="M520 400v-45h30v45zM660 400v-50h30v50zM935 400v-48h36v48z"/>
+    <path d="M488 325h24v22h-24zM560 325h24v22h-24zM638 288h24v24h-24zM688 288h24v24h-24zM895 318h26v22h-26zM988 318h26v22h-26z"/>
+  </g>
+  <!-- market stalls -->
+  <g>
+    <path d="M440 420h100l-12-35h-76z" fill="#e8a317"/>
+    <path d="M570 430h100l-12-35h-76z" fill="#c0482f"/>
+    <path d="M760 420h100l-12-35h-76z" fill="#2f6f9a"/>
+    <path d="M455 420v40M525 420v40M585 430v40M655 430v40M775 420v40M845 420v40" stroke="#f4e3c8" stroke-width="6"/>
+  </g>
+  <!-- palm trees -->
+  <g stroke="#5a3a28" stroke-width="14" fill="none" stroke-linecap="round">
+    <path d="M800 400Q815 300 795 200"/>
+    <path d="M1110 420Q1085 300 1115 170"/>
+  </g>
+  <g fill="#0d3221">
+    <path d="M795 200q-70-35-110 25q60-30 110-5q-45 5-65 60q35-45 70-52q40 7 70 55q-12-55-65-63q50-25 105 8q-35-60-115-28z"/>
+    <path d="M1115 170q-75-35-115 28q60-32 115-8q-50 8-68 65q35-48 72-55q38 7 62 52q-6-55-60-62q45-22 90 8q-28-58-96-28z"/>
+  </g>
+</svg>
