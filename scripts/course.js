@@ -12,25 +12,53 @@ const courses = [
 const courseList = document.querySelector("#course-list");
 const creditTotal = document.querySelector("#credit-total");
 const filterButtons = document.querySelectorAll(".filters button");
+const courseDialog = document.querySelector("#course-details");
 
 function displayCourses(list) {
   courseList.innerHTML = "";
   list.forEach((course) => {
     const li = document.createElement("li");
-    li.className = course.completed ? "course completed" : "course";
-    li.title = course.title;
-    li.textContent = `${course.subject} ${course.number}`;
+    const card = document.createElement("button");
+    const name = `${course.subject} ${course.number}`;
+    card.type = "button";
+    card.className = course.completed ? "course completed" : "course";
+    card.title = course.title;
+    card.textContent = course.completed ? `${name} ✓` : name;
     if (course.completed) {
-      const check = document.createElement("span");
-      check.className = "check";
-      check.textContent = " ✓";
-      check.setAttribute("aria-label", "completed");
-      li.appendChild(check);
+      card.setAttribute("aria-label", `${name}, completed`);
     }
+    card.setAttribute("aria-haspopup", "dialog");
+    card.addEventListener("click", () => displayCourseDetails(course));
+    li.appendChild(card);
     courseList.appendChild(li);
   });
   creditTotal.textContent = list.reduce((sum, course) => sum + course.credits, 0);
 }
+
+function displayCourseDetails(course) {
+  courseDialog.innerHTML = `
+    <div class="dialog-header">
+      <h2 id="course-dialog-heading">${course.subject} ${course.number}</h2>
+      <button type="button" class="close-dialog" aria-label="Close course details">&times;</button>
+    </div>
+    <div class="dialog-body">
+      <h3>${course.title}</h3>
+      <p><strong>Credits:</strong> ${course.credits}</p>
+      <p><strong>Certificate:</strong> ${course.certificate}</p>
+      <p>${course.description}</p>
+      <p><strong>Technology Stack:</strong> ${course.technology.join(", ")}</p>
+    </div>`;
+
+  courseDialog.querySelector(".close-dialog").addEventListener("click", () => courseDialog.close());
+  courseDialog.showModal();
+}
+
+// The content fills the dialog, so a click targeting the dialog itself landed on the backdrop.
+courseDialog.addEventListener("click", (event) => {
+  if (event.target === courseDialog) {
+    courseDialog.close();
+  }
+});
 
 function filterCourses(subject) {
   return subject === "All" ? courses : courses.filter((course) => course.subject === subject);
