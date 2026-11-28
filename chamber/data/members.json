@@ -1,0 +1,112 @@
+{
+  "members": [
+    {
+      "name": "Opa River Foods",
+      "tagline": "Taste of home",
+      "email": "opafoods@example.com",
+      "address": "12 Sample Market Road, Ile-Ife, Osun State",
+      "phone": "+234 800 000 0101",
+      "website": "https://www.example.com/opa-river-foods",
+      "image": "opa-river-foods.svg",
+      "membershipLevel": 3,
+      "category": "Food processing",
+      "description": "Packaged local staples sourced from farmers around Ife."
+    },
+    {
+      "name": "Adire House Textiles",
+      "tagline": "Tradition in every thread",
+      "email": "adire@example.com",
+      "address": "4 Sample Palace Way, Ile-Ife, Osun State",
+      "phone": "+234 800 000 0102",
+      "website": "https://www.example.com/adire-house",
+      "image": "adire-house.svg",
+      "membershipLevel": 2,
+      "category": "Textiles and fashion",
+      "description": "Hand-dyed adire fabric, tailoring, and dyeing workshops."
+    },
+    {
+      "name": "Cocoa Grove Cooperative",
+      "tagline": "Grown together",
+      "email": "cocoa@example.com",
+      "address": "27 Sample Ondo Road, Ile-Ife, Osun State",
+      "phone": "+234 800 000 0103",
+      "website": "https://www.example.com/cocoa-grove",
+      "image": "cocoa-grove.svg",
+      "membershipLevel": 3,
+      "category": "Agriculture",
+      "description": "A cooperative that dries, grades, and markets cocoa beans."
+    },
+    {
+      "name": "Bronze Heritage Gallery",
+      "tagline": "Art with a story",
+      "email": "gallery@example.com",
+      "address": "8 Sample Museum Close, Ile-Ife, Osun State",
+      "phone": "+234 800 000 0104",
+      "website": "https://www.example.com/bronze-heritage",
+      "image": "bronze-heritage.svg",
+      "membershipLevel": 2,
+      "category": "Arts and tourism",
+      "description": "Contemporary casting and craft inspired by the art of Ife."
+    },
+    {
+      "name": "BrightPath Data Labs",
+      "tagline": "Data made clear",
+      "email": "hello@example.com",
+      "address": "15 Sample University Road, Ile-Ife, Osun State",
+      "phone": "+234 800 000 0105",
+      "website": "https://www.example.com/brightpath",
+      "image": "brightpath.svg",
+      "membershipLevel": 3,
+      "category": "Technology",
+      "description": "Dashboards, data training, and websites for small businesses."
+    },
+    {
+      "name": "Sunrise Community Clinic",
+      "tagline": "Care for every family",
+      "email": "clinic@example.com",
+      "address": "31 Sample Ibadan Road, Ile-Ife, Osun State",
+      "phone": "+234 800 000 0106",
+      "website": "https://www.example.com/sunrise-clinic",
+      "image": "sunrise-clinic.svg",
+      "membershipLevel": 1,
+      "category": "Health care",
+      "description": "Family health services and community wellness days."
+    },
+    {
+      "name": "Oduduwa Builders Supply",
+      "tagline": "Build with confidence",
+      "email": "builders@example.com",
+      "address": "52 Sample Ede Road, Ile-Ife, Osun State",
+      "phone": "+234 800 000 0107",
+      "website": "https://www.example.com/oduduwa-builders",
+      "image": "oduduwa-builders.svg",
+      "membershipLevel": 1,
+      "category": "Construction",
+      "description": "Building materials, hardware, and local delivery."
+    },
+    {
+      "name": "Green Leaf Youth Initiative",
+      "tagline": "Young hands, green future",
+      "email": "youth@example.com",
+      "address": "6 Sample Mayfair Street, Ile-Ife, Osun State",
+      "phone": "+234 800 000 0108",
+      "website": "https://www.example.com/green-leaf",
+      "image": "green-leaf.svg",
+      "membershipLevel": 1,
+      "category": "Non-profit",
+      "description": "Job-skills mentoring and tree planting led by young people."
+    },
+    {
+      "name": "Palm Court Guest House",
+      "tagline": "Rest easy in Ife",
+      "email": "stay@example.com",
+      "address": "19 Sample Parakin Avenue, Ile-Ife, Osun State",
+      "phone": "+234 800 000 0109",
+      "website": "https://www.example.com/palm-court",
+      "image": "palm-court.svg",
+      "membershipLevel": 2,
+      "category": "Hospitality",
+      "description": "Comfortable rooms and meeting space for visitors to Ife."
+    }
+  ]
+}

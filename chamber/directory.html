@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Directory | Ile-Ife Chamber of Commerce</title>
+  <meta name="description" content="Browse member businesses and organizations of the Ile-Ife Chamber of Commerce, with addresses, phone numbers, websites, and membership levels.">
+  <meta name="author" content="Mike Asiabaka">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Business Directory | Ile-Ife Chamber of Commerce">
+  <meta property="og:description" content="Browse member businesses and organizations of the Ile-Ife Chamber of Commerce.">
+  <meta property="og:image" content="https://mikedechelsea.github.io/wdd231/chamber/images/og-image.png">
+  <meta property="og:url" content="https://mikedechelsea.github.io/wdd231/chamber/directory.html">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/date.js" defer></script>
+  <script src="scripts/theme.js" defer></script>
+  <script src="scripts/directory.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <img src="images/logo.svg" alt="Ile-Ife Chamber of Commerce logo" width="56" height="56">
+      <p class="site-name">Ile-Ife Chamber of Commerce</p>
+      <button id="theme-button" type="button" aria-pressed="false" aria-label="Dark mode">
+        <span class="theme-icon"></span>
+      </button>
+      <button id="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav id="primary-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="directory.html" class="current" aria-current="page">Directory</a></li>
+          <li><a href="join.html">Join</a></li>
+          <li><a href="discover.html">Discover</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Directory</h1>
+
+    <div class="view-toggle" role="group" aria-label="Choose directory layout">
+      <button type="button" id="grid-button" class="active" aria-pressed="true">Grid</button>
+      <button type="button" id="list-button" aria-pressed="false">List</button>
+    </div>
+
+    <p id="directory-status" role="status">Loading members…</p>
+    <div id="members" class="grid"></div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <p class="footer-title">Ile-Ife Chamber of Commerce</p>
+        <address>
+          10 Sample Chamber Road<br>
+          Ile-Ife, Osun State, Nigeria<br>
+          <a href="mailto:info@example.com">info@example.com</a><br>
+          <a href="tel:+2348000000100">+234 800 000 0100</a>
+        </address>
+      </div>
+      <ul class="social">
+        <li><a href="https://www.youtube.com/" aria-label="YouTube"><img src="images/youtube.svg" alt="" width="48" height="48"></a></li>
+        <li><a href="https://twitter.com/" aria-label="Twitter"><img src="images/twitter.svg" alt="" width="48" height="48"></a></li>
+        <li><a href="https://www.linkedin.com/" aria-label="LinkedIn"><img src="images/linkedin.svg" alt="" width="48" height="48"></a></li>
+      </ul>
+      <div>
+        <p>WDD 231 Class Project</p>
+        <p>Mike Asiabaka</p>
+        <p>&copy; <span id="currentyear"></span> Ile-Ife Chamber of Commerce</p>
+        <p id="lastModified"></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
