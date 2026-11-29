@@ -46,6 +46,9 @@
   .home-grid { grid-template-columns: repeat(2, 1fr); }
   .home-grid .panel:first-child { grid-column: 1 / -1; }
   .spotlights { grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); }
+
+  /* Join page: membership cards sit to the right of the form */
+  .join-layout { grid-template-columns: 2fr 1fr; align-items: start; }
 }
 
 @media (min-width: 1000px) {

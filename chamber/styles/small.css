@@ -241,6 +241,95 @@ h1 { color: var(--heading); margin: 0.25rem 0 1rem; font-size: 1.75rem; }
 .section-title { margin: 0 0 0.75rem; text-align: center; color: var(--heading); }
 .spotlights .details { line-height: 1.6; }
 
+/* Join page */
+.join-layout { display: grid; gap: 1.5rem; }
+
+.join-form { display: grid; gap: 1rem; align-content: start; }
+.join-form fieldset { display: grid; gap: 0.75rem; margin: 0; padding: 1rem; border: 1px solid var(--line); border-radius: 8px; background: var(--card); min-width: 0; }
+.join-form legend { padding: 0 0.4rem; font-weight: 800; color: var(--heading); }
+.join-form label { display: grid; gap: 0.25rem; font-weight: 600; }
+.join-form small { font-weight: 400; }
+
+.join-form input:not([type="submit"]),
+.join-form select,
+.join-form textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #6b7a70;
+  border-radius: 4px;
+  background: var(--background);
+  color: var(--text);
+  font: inherit;
+  font-weight: 400;
+}
+
+.join-form :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.join-form :user-invalid { border: 2px solid #c0392b; }
+
+.join-form input[type="submit"] {
+  justify-self: start;
+  padding: 0.75rem 1.5rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.join-form input[type="submit"]:hover { background: #1f6644; }
+
+.levels { display: grid; gap: 1rem; align-content: start; }
+.levels h2 { margin: 0; color: var(--heading); font-size: 1.35rem; text-align: center; }
+
+.level-card { padding: 0.75rem 1rem; text-align: center; animation: card-enter 0.7s ease-out backwards; }
+.level-card h3 { margin: 0; color: var(--heading); }
+.level-card p { margin: 0.25rem 0 0.5rem; }
+.level-card a { display: inline-block; padding: 0.25rem; font-weight: 800; }
+
+/* Cards arrive one after another when the page first loads */
+.level-card-bronze { border-top-color: #a8632a; animation-delay: 0.2s; }
+.level-card-silver { border-top-color: var(--silver); animation-delay: 0.4s; }
+.level-card-gold { border-top-color: var(--accent); animation-delay: 0.6s; }
+
+@keyframes card-enter {
+  from { opacity: 0; transform: translateY(1.5rem); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .level-card { animation: none; }
+}
+
+/* Membership benefit modals */
+.benefits {
+  width: min(92%, 28rem);
+  padding: 0; /* padding lives on the content so only backdrop clicks target the dialog */
+  border: 2px solid var(--primary);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+}
+
+.benefits::backdrop { background: rgba(5, 25, 15, 0.7); }
+.dialog-content { padding: 1.25rem; }
+.dialog-content h2 { margin: 0; color: var(--heading); }
+.fee { margin: 0.25rem 0; font-weight: 800; color: var(--link); }
+
+.close-dialog {
+  padding: 0.6rem 1.25rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* Thank you page */
+.summary { max-width: 36rem; margin-bottom: 1.5rem; }
+.summary dt { font-weight: 800; color: var(--heading); }
+.summary dd { margin: 0 0 0.75rem; overflow-wrap: anywhere; }
+
 /* Footer */
 footer { background: var(--primary); color: #fff; border-top: 4px solid var(--accent); }
 

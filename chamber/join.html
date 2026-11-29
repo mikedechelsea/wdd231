@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join | Ile-Ife Chamber of Commerce</title>
+  <meta name="description" content="Apply to join the Ile-Ife Chamber of Commerce and compare non-profit, Bronze, Silver, and Gold membership benefits.">
+  <meta name="author" content="Mike Asiabaka">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Join | Ile-Ife Chamber of Commerce">
+  <meta property="og:description" content="Apply to join the Ile-Ife Chamber of Commerce and compare non-profit, Bronze, Silver, and Gold membership benefits.">
+  <meta property="og:image" content="https://mikedechelsea.github.io/wdd231/chamber/images/og-image.png">
+  <meta property="og:url" content="https://mikedechelsea.github.io/wdd231/chamber/join.html">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/date.js" defer></script>
+  <script src="scripts/theme.js" defer></script>
+  <script type="module" src="scripts/join.js"></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <img src="images/logo.svg" alt="Ile-Ife Chamber of Commerce logo" width="56" height="56">
+      <p class="site-name">Ile-Ife Chamber of Commerce</p>
+      <button id="theme-button" type="button" aria-pressed="false" aria-label="Dark mode">
+        <span class="theme-icon"></span>
+      </button>
+      <button id="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav id="primary-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="directory.html">Directory</a></li>
+          <li><a href="join.html" class="current" aria-current="page">Join</a></li>
+          <li><a href="discover.html">Discover</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Join the Chamber</h1>
+    <p>Complete the application below to become a member. Fields marked with * are required.</p>
+
+    <div class="join-layout">
+      <form class="join-form" method="get" action="thankyou.html">
+        <fieldset>
+          <legend>About You</legend>
+          <label>First Name *
+            <input type="text" name="firstname" required autocomplete="given-name" title="Your first name">
+          </label>
+          <label>Last Name *
+            <input type="text" name="lastname" required autocomplete="family-name" title="Your last name">
+          </label>
+          <label>Organizational Title
+            <input type="text" name="orgtitle" autocomplete="organization-title" pattern="[A-Za-z\- ]{7,}" title="At least 7 characters: letters, spaces, and hyphens only">
+            <small>At least 7 letters, spaces, or hyphens.</small>
+          </label>
+          <label>Email *
+            <input type="email" name="email" required autocomplete="email" title="Your email address" placeholder="name@example.com">
+          </label>
+          <label>Mobile Phone *
+            <input type="tel" name="phone" required autocomplete="tel" title="Your mobile phone number">
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Organization</legend>
+          <label>Business or Organization Name *
+            <input type="text" name="organization" required autocomplete="organization" title="Your business or organization name">
+          </label>
+          <label>Membership Level
+            <select name="membership" title="Choose a membership level">
+              <option value="np">NP Membership (non-profit, no fee)</option>
+              <option value="bronze" selected>Bronze Membership</option>
+              <option value="silver">Silver Membership</option>
+              <option value="gold">Gold Membership</option>
+            </select>
+          </label>
+          <label>Business or Organization Description
+            <textarea name="description" rows="5" title="Describe your business or organization"></textarea>
+          </label>
+        </fieldset>
+
+        <input type="hidden" name="timestamp" id="timestamp">
+        <input type="submit" value="Submit Application">
+      </form>
+
+      <section class="levels" aria-labelledby="levels-heading">
+        <h2 id="levels-heading">Membership Levels</h2>
+        <div class="panel level-card level-card-np">
+          <h3>NP Membership</h3>
+          <p>For non-profit organizations</p>
+          <a href="#np-dialog" data-dialog="np-dialog" aria-haspopup="dialog">View NP benefits</a>
+        </div>
+        <div class="panel level-card level-card-bronze">
+          <h3>Bronze Membership</h3>
+          <p>For new and small businesses</p>
+          <a href="#bronze-dialog" data-dialog="bronze-dialog" aria-haspopup="dialog">View Bronze benefits</a>
+        </div>
+        <div class="panel level-card level-card-silver">
+          <h3>Silver Membership</h3>
+          <p>For growing businesses</p>
+          <a href="#silver-dialog" data-dialog="silver-dialog" aria-haspopup="dialog">View Silver benefits</a>
+        </div>
+        <div class="panel level-card level-card-gold">
+          <h3>Gold Membership</h3>
+          <p>For maximum visibility</p>
+          <a href="#gold-dialog" data-dialog="gold-dialog" aria-haspopup="dialog">View Gold benefits</a>
+        </div>
+      </section>
+    </div>
+
+    <dialog id="np-dialog" class="benefits" aria-labelledby="np-heading">
+      <div class="dialog-content">
+        <h2 id="np-heading">NP Membership</h2>
+        <p class="fee">No fee</p>
+        <ul>
+          <li>Business directory listing</li>
+          <li>Monthly chamber newsletter</li>
+          <li>Invitations to community events</li>
+        </ul>
+        <button type="button" class="close-dialog">Close</button>
+      </div>
+    </dialog>
+
+    <dialog id="bronze-dialog" class="benefits" aria-labelledby="bronze-heading">
+      <div class="dialog-content">
+        <h2 id="bronze-heading">Bronze Membership</h2>
+        <p class="fee">₦25,000 per year</p>
+        <ul>
+          <li>Business directory listing with website link</li>
+          <li>Two networking luncheons each year</li>
+          <li>10% discount on chamber events</li>
+          <li>One business training workshop</li>
+        </ul>
+        <button type="button" class="close-dialog">Close</button>
+      </div>
+    </dialog>
+
+    <dialog id="silver-dialog" class="benefits" aria-labelledby="silver-heading">
+      <div class="dialog-content">
+        <h2 id="silver-heading">Silver Membership</h2>
+        <p class="fee">₦60,000 per year</p>
+        <ul>
+          <li>All Bronze benefits</li>
+          <li>Eligibility for home page spotlights</li>
+          <li>Quarterly business training</li>
+          <li>Two social media features each year</li>
+          <li>20% discount on chamber events</li>
+        </ul>
+        <button type="button" class="close-dialog">Close</button>
+      </div>
+    </dialog>
+
+    <dialog id="gold-dialog" class="benefits" aria-labelledby="gold-heading">
+      <div class="dialog-content">
+        <h2 id="gold-heading">Gold Membership</h2>
+        <p class="fee">₦150,000 per year</p>
+        <ul>
+          <li>All Silver benefits</li>
+          <li>Event sponsorship opportunities</li>
+          <li>Advertising in chamber publications</li>
+          <li>Monthly social media features</li>
+          <li>Free entry to all networking luncheons</li>
+          <li>40% discount on chamber events</li>
+        </ul>
+        <button type="button" class="close-dialog">Close</button>
+      </div>
+    </dialog>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <p class="footer-title">Ile-Ife Chamber of Commerce</p>
+        <address>
+          10 Sample Chamber Road<br>
+          Ile-Ife, Osun State, Nigeria<br>
+          <a href="mailto:info@ileifechamber.example">info@ileifechamber.example</a><br>
+          <a href="tel:+2348000000100">+234 800 000 0100</a>
+        </address>
+      </div>
+      <ul class="social">
+        <li><a href="https://www.youtube.com/" aria-label="YouTube"><img src="images/youtube.svg" alt="" width="48" height="48"></a></li>
+        <li><a href="https://twitter.com/" aria-label="Twitter"><img src="images/twitter.svg" alt="" width="48" height="48"></a></li>
+        <li><a href="https://www.linkedin.com/" aria-label="LinkedIn"><img src="images/linkedin.svg" alt="" width="48" height="48"></a></li>
+      </ul>
+      <div>
+        <p>WDD 231 Class Project</p>
+        <p>Mike Asiabaka</p>
+        <p>&copy; <span id="currentyear"></span> Ile-Ife Chamber of Commerce</p>
+        <p id="lastModified"></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
