@@ -58,3 +58,35 @@
   .list .member { grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); }
   .list .details { grid-template-columns: 1fr 1fr 1.3fr; }
 }
+
+/* Discover page, medium screens (641px to 1024px) */
+@media (min-width: 641px) {
+  .places {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "p1 p1"
+      "p2 p3"
+      "p4 p5"
+      "p6 p6"
+      "p7 p8";
+  }
+
+  /* Image hover effect, left off for the mobile view */
+  .place img { transition: transform 0.4s, filter 0.4s; }
+  .place img:hover { transform: scale(1.08); filter: saturate(1.4) brightness(1.05); }
+}
+
+/* Discover page, large screens (1025px and above) */
+@media (min-width: 1025px) {
+  .places {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-areas:
+      "p1 p1 p2 p3"
+      "p4 p5 p6 p6"
+      "p7 p7 p8 p8";
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .place img { transition: none; }
+}
